@@ -38,6 +38,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0324-wiggle-sort-ii](https://github.com/omdholariya007/caesar_path/tree/master/0324-wiggle-sort-ii) |
 | [0334-increasing-triplet-subsequence](https://github.com/omdholariya007/caesar_path/tree/master/0334-increasing-triplet-subsequence) |
 | [0347-top-k-frequent-elements](https://github.com/omdholariya007/caesar_path/tree/master/0347-top-k-frequent-elements) |
+| [0396-rotate-function](https://github.com/omdholariya007/caesar_path/tree/master/0396-rotate-function) |
 | [0413-arithmetic-slices](https://github.com/omdholariya007/caesar_path/tree/master/0413-arithmetic-slices) |
 | [0427-construct-quad-tree](https://github.com/omdholariya007/caesar_path/tree/master/0427-construct-quad-tree) |
 | [0435-non-overlapping-intervals](https://github.com/omdholariya007/caesar_path/tree/master/0435-non-overlapping-intervals) |
@@ -143,6 +144,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0189-rotate-array](https://github.com/omdholariya007/caesar_path/tree/master/0189-rotate-array) |
 | [0279-perfect-squares](https://github.com/omdholariya007/caesar_path/tree/master/0279-perfect-squares) |
 | [0372-super-pow](https://github.com/omdholariya007/caesar_path/tree/master/0372-super-pow) |
+| [0396-rotate-function](https://github.com/omdholariya007/caesar_path/tree/master/0396-rotate-function) |
 | [0507-perfect-number](https://github.com/omdholariya007/caesar_path/tree/master/0507-perfect-number) |
 | [0628-maximum-product-of-three-numbers](https://github.com/omdholariya007/caesar_path/tree/master/0628-maximum-product-of-three-numbers) |
 | [0670-maximum-swap](https://github.com/omdholariya007/caesar_path/tree/master/0670-maximum-swap) |
@@ -176,6 +178,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0279-perfect-squares](https://github.com/omdholariya007/caesar_path/tree/master/0279-perfect-squares) |
 | [0322-coin-change](https://github.com/omdholariya007/caesar_path/tree/master/0322-coin-change) |
 | [0338-counting-bits](https://github.com/omdholariya007/caesar_path/tree/master/0338-counting-bits) |
+| [0396-rotate-function](https://github.com/omdholariya007/caesar_path/tree/master/0396-rotate-function) |
 | [0397-integer-replacement](https://github.com/omdholariya007/caesar_path/tree/master/0397-integer-replacement) |
 | [0413-arithmetic-slices](https://github.com/omdholariya007/caesar_path/tree/master/0413-arithmetic-slices) |
 | [0435-non-overlapping-intervals](https://github.com/omdholariya007/caesar_path/tree/master/0435-non-overlapping-intervals) |

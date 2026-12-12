@@ -28,6 +28,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0179-largest-number](https://github.com/omdholariya007/caesar_path/tree/master/0179-largest-number) |
 | [0189-rotate-array](https://github.com/omdholariya007/caesar_path/tree/master/0189-rotate-array) |
 | [0198-house-robber](https://github.com/omdholariya007/caesar_path/tree/master/0198-house-robber) |
+| [0200-number-of-islands](https://github.com/omdholariya007/caesar_path/tree/master/0200-number-of-islands) |
 | [0213-house-robber-ii](https://github.com/omdholariya007/caesar_path/tree/master/0213-house-robber-ii) |
 | [0215-kth-largest-element-in-an-array](https://github.com/omdholariya007/caesar_path/tree/master/0215-kth-largest-element-in-an-array) |
 | [0240-search-a-2d-matrix-ii](https://github.com/omdholariya007/caesar_path/tree/master/0240-search-a-2d-matrix-ii) |
@@ -117,11 +118,13 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0100-same-tree](https://github.com/omdholariya007/caesar_path/tree/master/0100-same-tree) |
+| [0200-number-of-islands](https://github.com/omdholariya007/caesar_path/tree/master/0200-number-of-islands) |
 | [1382-balance-a-binary-search-tree](https://github.com/omdholariya007/caesar_path/tree/master/1382-balance-a-binary-search-tree) |
 ## Breadth-First Search
 |  |
 | ------- |
 | [0100-same-tree](https://github.com/omdholariya007/caesar_path/tree/master/0100-same-tree) |
+| [0200-number-of-islands](https://github.com/omdholariya007/caesar_path/tree/master/0200-number-of-islands) |
 | [0279-perfect-squares](https://github.com/omdholariya007/caesar_path/tree/master/0279-perfect-squares) |
 | [0322-coin-change](https://github.com/omdholariya007/caesar_path/tree/master/0322-coin-change) |
 ## Binary Tree
@@ -271,6 +274,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0036-valid-sudoku](https://github.com/omdholariya007/caesar_path/tree/master/0036-valid-sudoku) |
 | [0064-minimum-path-sum](https://github.com/omdholariya007/caesar_path/tree/master/0064-minimum-path-sum) |
+| [0200-number-of-islands](https://github.com/omdholariya007/caesar_path/tree/master/0200-number-of-islands) |
 | [0240-search-a-2d-matrix-ii](https://github.com/omdholariya007/caesar_path/tree/master/0240-search-a-2d-matrix-ii) |
 | [0427-construct-quad-tree](https://github.com/omdholariya007/caesar_path/tree/master/0427-construct-quad-tree) |
 | [0807-max-increase-to-keep-city-skyline](https://github.com/omdholariya007/caesar_path/tree/master/0807-max-increase-to-keep-city-skyline) |
@@ -555,4 +559,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0075-sort-colors](https://github.com/omdholariya007/caesar_path/tree/master/0075-sort-colors) |
+## Union-Find
+|  |
+| ------- |
+| [0200-number-of-islands](https://github.com/omdholariya007/caesar_path/tree/master/0200-number-of-islands) |
 <!---LeetCode Topics End-->
